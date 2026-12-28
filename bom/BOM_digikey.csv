@@ -1,0 +1,10 @@
+Quantity,Part Number,Manufacturer,Customer Reference,Description
+1,CD74HC4060E,Texas Instruments,U1,14 stage binary counter with oscillator DIP-16 (1 spare)
+1,ED16DT,On Shore Technology,U1 socket,16 position DIP socket
+4,WP7113ID,Kingbright,D1 D4 D6 D8,5 mm red diffused LED
+4,WP7113YD,Kingbright,D2 D3 D5 D7,5 mm yellow diffused LED
+8,CFR-25JB-52-330R,YAGEO,R1-R8,330 ohm 1/4 W carbon film
+1,CFR-25JB-52-47K,YAGEO,R9,47k 1/4 W carbon film
+1,CFR-25JB-52-100K,YAGEO,R10,100k 1/4 W carbon film
+1,C322C104K5R5TA,KEMET,C1,0.1 uF 50 V X7R radial ceramic 5.08 mm lead spacing
+1,106,Keystone Electronics,BT1,CR2032 coin cell holder through hole Keystone 106 (pins 20.49 mm apart)

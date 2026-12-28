@@ -1,0 +1,14 @@
+Ref,Qty,Part,Amazon.ca search link,Est. price CAD
+U1,1,74HC4060 counter chip DIP-16 (HC type; buy 2),https://www.amazon.ca/s?k=74HC4060+DIP-16,2.17
+U1 socket,1,16 pin DIP IC socket,https://www.amazon.ca/s?k=16+pin+DIP+IC+socket,0.50
+D1 D3 D6 D8,4,5mm red LED,https://www.amazon.ca/s?k=5mm+LED+assortment+kit+red+yellow,0.80
+D2 D4 D5 D7,4,5mm yellow LED,same LED kit,0.80
+R1-R8,8,330 ohm 1/4 W (lies flat),https://www.amazon.ca/s?k=1%2F4W+resistor+assortment+kit,0.80
+R9,1,47k 1/4 W,same resistor kit,0.10
+R10,1,100k 1/4 W,same resistor kit,0.10
+C1,1,100 nF ceramic disc capacitor,https://www.amazon.ca/s?k=ceramic+disc+capacitor+assortment+kit+100nF,0.15
+BT1,1,CR2032 holder Keystone 106 through hole (pins 20.49 mm apart; check the seller's photo or part number),https://www.amazon.ca/s?k=CR2032+battery+holder+through+hole+DIP,1.30
+Cell,1,CR2032 3 V battery,https://www.amazon.ca/s?k=CR2032+3V+battery,1.50
+Key ring,1,small split key ring (fits a 3.2 mm hole),https://www.amazon.ca/s?k=small+split+key+ring+bulk,0.30
+PCB,1,5 boards 96 x 78 mm tam shaped BLUE mask white silkscreen (JLCPCB),https://jlcpcb.com,3.00
+TOTAL,,,,11.72
